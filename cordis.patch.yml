@@ -1,0 +1,5 @@
+# dsh-file-upload bundle patch: inserts the plugin row into the web composition.
+# Install with `dsh plugin --profile <name> add <path-or-git-url>`.
+- insert:
+    - id: dsh-file-upload
+      name: dsh-file-upload
